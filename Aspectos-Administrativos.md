@@ -1,14 +1,14 @@
-## Estudiantes:
+## Estudiantes
 - Ricardo Antonio Borbón Mena    carnet: 2021132065
-- Víctor Cruz Jiménez            carnet: 2021
+- Víctor Cruz Jiménez            carnet: 2021117864
 
-## Curso: 
+## Curso
 Algoritmos y Estructuras de Datos II (CE-2103)
 
-## Profesor:
+## Profesor
 Leonardo Araya Martínez
 
-## Evaluación:
+## Evaluación
 Primer Proyecto Programado
 
 ## Fecha
